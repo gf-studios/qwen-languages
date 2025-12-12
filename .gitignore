@@ -1,0 +1,32 @@
+# Python venv
+venv/
+__pycache__/
+
+# HF downloaded model files
+*.bin
+*.safetensors
+*.pt
+*.h5
+*.msgpack
+*.index.json
+
+# HF cache
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# Unsloth outputs
+outputs/
+checkpoints/
+qwen2.5-*/  # any local model folder
+
+# Training data
+*.jsonl
+*.jsonl.gz
+*.csv
+
+# General junk
+*.log
+*.tmp
+
+unsloth_compiled_cache
